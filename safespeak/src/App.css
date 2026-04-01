@@ -1,0 +1,20 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+background: linear-gradient(135deg,#0f172a,#1e293b,#020617);
+color:white;
+}
+
+button{
+cursor:pointer;
+transition:all 0.3s ease;
+}
+
+section{
+padding:80px 10%;
+}

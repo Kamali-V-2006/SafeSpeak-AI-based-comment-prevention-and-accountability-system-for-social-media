@@ -1,0 +1,38 @@
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:60px;
+}
+
+.feature-card{
+padding:30px;
+border-radius:18px;
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+backdrop-filter:blur(10px);
+transition:all 0.3s ease;
+}
+
+.feature-card h3{
+margin-bottom:15px;
+}
+
+.feature-card p{
+color:#cbd5f5;
+}
+
+.feature-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 30px rgba(0,0,0,0.4);
+}
+
+.feature-icon{
+font-size:32px;
+margin-bottom:15px;
+color:#818cf8;
+}
+
+.feature-card{
+text-align:center;
+}

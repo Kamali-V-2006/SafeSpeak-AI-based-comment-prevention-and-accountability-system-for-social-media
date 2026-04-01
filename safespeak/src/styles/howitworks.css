@@ -1,0 +1,31 @@
+.how{
+text-align:center;
+}
+
+.how h2{
+font-size:40px;
+margin-bottom:60px;
+}
+
+.steps{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+}
+
+.step{
+padding:30px;
+border-radius:16px;
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+}
+
+.step h3{
+font-size:36px;
+color:#a78bfa;
+margin-bottom:10px;
+}
+
+.step p{
+color:#cbd5f5;
+}
